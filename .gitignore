@@ -1,0 +1,8 @@
+code/obj/
+code/bin/
+*.o
+*.d
+*.img
+*.log
+.qemu.out
+.gdb.in
